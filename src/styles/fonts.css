@@ -1,0 +1,117 @@
+@font-face {
+  font-family: 'StatesRoundedWeb-Book';
+  src:
+    local('StatesRoundedWeb Book'),
+    local('StatesRoundedWeb-Book'),
+    url('/fonts/StatesRoundedWeb-Book.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'StatesRoundedWeb';
+  src:
+    local('StatesRoundedWeb Book'),
+    local('StatesRoundedWeb-Book'),
+    url('/fonts/StatesRoundedWeb-Book.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MillingDuplex1mm';
+  src:
+    local('Milling Duplex 1mm'),
+    local('Milling-Duplex1mm'),
+    url('/fonts/Milling-Duplex1mm.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MillingTriplex1mm';
+  src:
+    local('Milling Triplex 1mm'),
+    local('Milling-Triplex1mm'),
+    url('/fonts/Milling-Triplex1mm.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Selecta';
+  src:
+    local('Selecta'),
+    local('Selecta Regular'),
+    url('/fonts/Selecta-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Andret';
+  src:
+    local('Andret'),
+    local('Andret Regular'),
+    url('/fonts/Andret_Regular_270b3ec71f.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Visual';
+  src: url('/fonts/Visual-Semibold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'AcrylicOrtho-Regular';
+  src:
+    local('Acrylic Ortho Regular'),
+    local('Acrylic-Ortho-TRIAL-Regular'),
+    url('/fonts/Acrylic-Ortho-TRIAL-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'AcrylicOrtho-Book';
+  src:
+    local('Acrylic Ortho Book'),
+    local('Acrylic-Ortho-TRIAL-Book'),
+    url('/fonts/Acrylic-Ortho-TRIAL-Book.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'AcrylicPseudo-Regular';
+  src:
+    local('Acrylic Pseudo Regular'),
+    local('Acrylic-Pseudo-TRIAL-Regular'),
+    url('/fonts/Acrylic-Pseudo-TRIAL-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'AcrylicPseudo-Book';
+  src:
+    local('Acrylic Pseudo Book'),
+    local('Acrylic-Pseudo-TRIAL-Book'),
+    url('/fonts/Acrylic-Pseudo-TRIAL-Book.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

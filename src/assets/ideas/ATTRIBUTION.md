@@ -1,0 +1,28 @@
+## Idea Back Images
+
+- `control-do-not-touch.jpg` — "Warning – do not touch sign ~20OGKUXG", Grzegorz W. Tezycki, CC BY-SA, https://commons.wikimedia.org/w/index.php?curid=129050546
+- `control-intersection-signage.jpg` — "SA road sign - Intersection right", Mongoleia44, CC0, https://commons.wikimedia.org/w/index.php?curid=175915027
+- `control-mirrored-noise.jpg` — "Op Art Holiday Card for Chelcia Pratt", Dan Zen, CC BY, https://www.flickr.com/photos/16077535@N00/5252631716
+- `control-single-module-alphabet.jpg` — "Modular letters ...", bjornmeansbear, CC BY-SA, https://www.flickr.com/photos/64519085@N00/8949513797
+- `control-elevator-panel.jpg` — "Tetraphobia (no button for 4th floor in an elevator)", Mk2010, CC BY-SA, https://commons.wikimedia.org/w/index.php?curid=51555052
+- `control-emotion-archive.jpg` — "Wooden Card Catalog Furniture", MarkBuckawicki, CC0, https://commons.wikimedia.org/w/index.php?curid=68147692
+- `control-voice-type.jpg` — "Near-open central unrounded vowel spectrogram", Big Blue Gnu, CC BY-SA, https://commons.wikimedia.org/w/index.php?curid=179051289
+- `control-endless-queue.jpg` — "Fraport Greece queue barrier at Zakynthos airport.", Coldbolt, CC BY-SA, https://commons.wikimedia.org/w/index.php?curid=108264926
+- `control-civic-dial.jpg` — "A Public Clock", oatsy40, CC BY, https://www.flickr.com/photos/68089229@N06/6385645161
+- `spont-dice-board-game.jpg` — "Birdfeeder dice tower in Wingspan board game", Pongracz Zsolt, CC BY-SA, https://commons.wikimedia.org/w/index.php?curid=112688230
+- `spont-shifted-layout-logo.jpg` — "Computer-keyboard-key-Alt Gr plus Q", Plennert, CC BY-SA, https://commons.wikimedia.org/w/index.php?curid=83063342
+- `spont-infinite-trinket-package.jpg` — "Wakayama Electric Railway Omocha EC capsule toy vending machine", Takobou, CC BY-SA, https://commons.wikimedia.org/w/index.php?curid=13273763
+- `spont-abstract-banknote.jpg` — "Banknotes designed by Kolo Moser", Double--M, CC BY, https://www.flickr.com/photos/49879584@N00/5223015616
+- `spont-fold-led-poster.jpg` — "Free crumpled paper texture background", Rawpixel, CC0, https://www.rawpixel.com/image/5904241/photo-image-background-texture-public-domain
+- `spont-shuffle-playlist.jpg` — "Skipping vinyl resurgence and forward to cassette mixtapes.", Joe Crawford, CC BY, https://www.flickr.com/photos/37996599088@N01/23593922092
+- `spont-latency-lines.jpg` — "Data storm", Herkie, CC BY-SA, https://www.flickr.com/photos/44038067@N00/450303689
+- `spont-headline-collision.jpg` — "UK News Brexit Headlines 22nd June 2016", jeffdjevdet, CC BY, https://www.flickr.com/photos/126917537@N03/28446322885
+- `sym-hyper-manual.jpg` — "User Manuals - Robo Systems Computer Aided Design, 1986-1987", Museums Victoria, CC BY, https://collections.museumsvictoria.com.au/items/724652
+- `sym-randomized-dose.jpg` — "Pills in blister pack", Unknown, CC0, https://commons.wikimedia.org/w/index.php?curid=121342965
+- `sym-postcard-past-self.jpg` — "Handwritten postcard to Etta Russell, 1897 June 1", Cambridge Room at the Cambridge Public Library, PDM, https://www.flickr.com/photos/140174526@N06/27647981073
+- `sym-false-wayfinding.jpg` — "Fort Zachary Taylor Historic State Park Signpost", mattk1979, CC BY-SA, https://www.flickr.com/photos/24879135@N04/5916845506
+- `sym-logo-for-nothing.jpg` — "HUH . . .?!? BERNARD DEHYDRATED WATER Product.", EraPhernalia Vintage, CC BY-SA, https://www.flickr.com/photos/28510393@N07/2691558545
+- `sym-how-not-to-draw.jpg` — "Munich U-Bahn pictographic instructions", Florian Hardwig, CC BY-NC-SA, https://www.flickr.com/photos/52362783@N00/51400502542
+- `sym-forced-protocol.jpg` — "The stopwatch timer is running in the background", Nokia releases, CC BY-SA, https://commons.wikimedia.org/w/index.php?curid=5391274
+- `sym-late-start.jpg` — "New Amsterdam Theatre Marquee Clock 8090", Brechtbug, CC BY-NC-ND, https://www.flickr.com/photos/93779577@N00/47069630854
+- `sym-opposite-theme.jpg` — "Yin Yang - Symbol", DonkeyHotey, CC BY, https://www.flickr.com/photos/47422005@N04/5727907084

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>tulkit — design tools</title>
+      <meta name="description" content="Creative tools: Blur, Warp, Color, Kinetic, Field, Flow, Nova, Thread, Form. Prototype and export." />
+      <meta name="theme-color" content="#1a1819" />
+      <meta property="og:type" content="website" />
+      <meta property="og:title" content="tulkit — design tools" />
+      <meta property="og:description" content="Creative tools: Blur, Warp, Color, Kinetic, Field, Flow, Nova, Thread, Form. Prototype and export." />
+      <link rel="preload" href="/fonts/StatesRoundedWeb-Book.otf" as="font" type="font/otf" crossorigin="anonymous" />
+      <link rel="preload" href="/fonts/Visual-Semibold.otf" as="font" type="font/otf" crossorigin="anonymous" />
+    </head>
+
+    <body>
+      <!-- Squircle clipPath for true superellipse corners (responsive via objectBoundingBox) -->
+      <svg aria-hidden="true" style="position:absolute;width:0;height:0;clip:rect(0,0,0,0);overflow:hidden">
+        <defs>
+          <clipPath id="squircleClip" clipPathUnits="objectBoundingBox">
+            <path fill="black" d="M 0,.5 C 0,0 0,0 .5,0 S 1,0 1,.5 1,1 .5,1 0,1 0,.5 Z"/>
+          </clipPath>
+        </defs>
+      </svg>
+      <div id="root"></div>
+      <script type="module" src="/src/main.tsx"></script>
+    </body>
+  </html>
+  
